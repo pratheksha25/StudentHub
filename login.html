@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Smart Student Hub - Login</title>
+
+<link rel="stylesheet" href="css/login.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="login-box">
+
+<h1>Smart Student Hub</h1>
+
+<p>Login to continue</p>
+
+<form>
+
+<label>Select Role</label>
+
+<select id="role">
+
+<option value="">Choose Role</option>
+
+<option value="student">Student</option>
+
+<option value="faculty">Faculty</option>
+
+<option value="admin">Admin</option>
+
+</select>
+
+<label>Email</label>
+
+<input
+type="email"
+placeholder="Enter Email"
+required>
+
+<label>Password</label>
+
+<div class="password-box">
+
+<input
+type="password"
+id="password"
+placeholder="Enter Password"
+required>
+
+<button
+type="button"
+onclick="togglePassword()">
+
+👁
+
+</button>
+
+</div>
+
+<div class="options">
+
+<label>
+
+<input type="checkbox">
+
+Remember Me
+
+</label>
+
+<a href="#">Forgot Password?</a>
+
+</div>
+
+<button
+type="button"
+class="login-btn"
+onclick="login()">
+
+Login
+
+</button>
+
+<p>
+
+Don't have an account?
+
+<a href="register.html">
+
+Register
+
+</a>
+
+</p>
+
+</form>
+
+</div>
+
+</div>
+
+<script src="js/login.js"></script>
+
+</body>
+</html>

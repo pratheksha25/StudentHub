@@ -1,0 +1,123 @@
+<div class="reports-container">
+
+    <div class="reports-card">
+
+        <h2>Reports</h2>
+
+        <p>Generate and download achievement reports.</p>
+
+        <div class="filter-section">
+
+            <select id="department">
+                <option>All Departments</option>
+                <option>AI & DS</option>
+                <option>CSE</option>
+                <option>IT</option>
+                <option>ECE</option>
+                <option>EEE</option>
+            </select>
+
+            <select id="category">
+                <option>All Categories</option>
+                <option>Certificate</option>
+                <option>Internship</option>
+                <option>Project</option>
+                <option>Workshop</option>
+                <option>Hackathon</option>
+            </select>
+
+            <input type="date" id="fromDate">
+
+            <input type="date" id="toDate">
+
+            <button class="generate-btn"
+                    onclick="generateReport()">
+
+                Generate Report
+
+            </button>
+
+        </div>
+
+        <table class="report-table">
+
+            <thead>
+
+                <tr>
+
+                    <th>Report ID</th>
+                    <th>Department</th>
+                    <th>Category</th>
+                    <th>Total Records</th>
+                    <th>Generated On</th>
+                    <th>Download</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody>
+
+                <tr>
+
+                    <td>R001</td>
+                    <td>AI & DS</td>
+                    <td>Certificate</td>
+                    <td>120</td>
+                    <td>23-07-2026</td>
+
+                    <td>
+
+                        <button class="download-btn"
+                                onclick="downloadPDF()">
+
+                            PDF
+
+                        </button>
+
+                        <button class="excel-btn"
+                                onclick="downloadExcel()">
+
+                            Excel
+
+                        </button>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>R002</td>
+                    <td>CSE</td>
+                    <td>Internship</td>
+                    <td>65</td>
+                    <td>23-07-2026</td>
+
+                    <td>
+
+                        <button class="download-btn"
+                                onclick="downloadPDF()">
+
+                            PDF
+
+                        </button>
+
+                        <button class="excel-btn"
+                                onclick="downloadExcel()">
+
+                            Excel
+
+                        </button>
+
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>

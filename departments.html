@@ -1,0 +1,135 @@
+<div class="department-container">
+
+    <div class="department-card">
+
+        <h2>Department Management</h2>
+
+        <p>Manage all departments in the institution.</p>
+
+        <div class="toolbar">
+
+            <input
+                type="text"
+                id="searchDepartment"
+                placeholder="Search Department">
+
+            <button class="add-btn" onclick="addDepartment()">
+
+                <i class="fa-solid fa-plus"></i>
+
+                Add Department
+
+            </button>
+
+        </div>
+
+        <table class="department-table">
+
+            <thead>
+
+                <tr>
+
+                    <th>ID</th>
+                    <th>Department</th>
+                    <th>HOD</th>
+                    <th>Faculty</th>
+                    <th>Students</th>
+                    <th>Actions</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody>
+
+                <tr>
+
+                    <td>1</td>
+                    <td>Artificial Intelligence & Data Science</td>
+                    <td>Dr. Rajesh Kumar</td>
+                    <td>12</td>
+                    <td>180</td>
+
+                    <td>
+
+                        <button class="edit-btn"
+                                onclick="editDepartment()">
+
+                            Edit
+
+                        </button>
+
+                        <button class="delete-btn"
+                                onclick="deleteDepartment()">
+
+                            Delete
+
+                        </button>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>2</td>
+                    <td>Computer Science Engineering</td>
+                    <td>Dr. Priya Sharma</td>
+                    <td>15</td>
+                    <td>220</td>
+
+                    <td>
+
+                        <button class="edit-btn"
+                                onclick="editDepartment()">
+
+                            Edit
+
+                        </button>
+
+                        <button class="delete-btn"
+                                onclick="deleteDepartment()">
+
+                            Delete
+
+                        </button>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>3</td>
+                    <td>Information Technology</td>
+                    <td>Dr. Arjun</td>
+                    <td>10</td>
+                    <td>160</td>
+
+                    <td>
+
+                        <button class="edit-btn"
+                                onclick="editDepartment()">
+
+                            Edit
+
+                        </button>
+
+                        <button class="delete-btn"
+                                onclick="deleteDepartment()">
+
+                            Delete
+
+                        </button>
+
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>

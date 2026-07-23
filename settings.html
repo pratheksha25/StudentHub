@@ -1,0 +1,106 @@
+<div class="settings-container">
+
+    <div class="settings-card">
+
+        <h2>Admin Settings</h2>
+
+        <p>Manage your profile and system settings.</p>
+
+        <form>
+
+            <div class="settings-grid">
+
+                <div class="input-group">
+                    <label>Admin Name</label>
+                    <input type="text" value="Administrator">
+                </div>
+
+                <div class="input-group">
+                    <label>Email</label>
+                    <input type="email" value="admin@college.edu">
+                </div>
+
+                <div class="input-group">
+                    <label>Phone Number</label>
+                    <input type="text" value="9876543210">
+                </div>
+
+                <div class="input-group">
+                    <label>College Name</label>
+                    <input type="text" value="ABC College of Engineering">
+                </div>
+
+                <div class="input-group">
+                    <label>Current Password</label>
+                    <input type="password" placeholder="Current Password">
+                </div>
+
+                <div class="input-group">
+                    <label>New Password</label>
+                    <input type="password" placeholder="New Password">
+                </div>
+
+                <div class="input-group">
+                    <label>Confirm Password</label>
+                    <input type="password" placeholder="Confirm Password">
+                </div>
+
+                <div class="input-group">
+                    <label>Email Notifications</label>
+
+                    <select>
+
+                        <option>Enabled</option>
+                        <option>Disabled</option>
+
+                    </select>
+
+                </div>
+
+                <div class="input-group">
+                    <label>Theme</label>
+
+                    <select>
+
+                        <option>Light</option>
+                        <option>Dark</option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+            <div class="button-group">
+
+                <button type="button"
+                        class="save-btn"
+                        onclick="saveSettings()">
+
+                    Save Settings
+
+                </button>
+
+                <button type="button"
+                        class="backup-btn"
+                        onclick="backupDatabase()">
+
+                    Backup Database
+
+                </button>
+
+                <button type="button"
+                        class="restore-btn"
+                        onclick="restoreDatabase()">
+
+                    Restore Database
+
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</div>

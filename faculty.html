@@ -1,0 +1,110 @@
+<div class="faculty-container">
+
+    <div class="faculty-card">
+
+        <h2>Faculty Management</h2>
+
+        <p>Manage all faculty members.</p>
+
+        <div class="toolbar">
+
+            <input
+                type="text"
+                id="searchFaculty"
+                placeholder="Search Faculty">
+
+            <button class="add-btn" onclick="addFaculty()">
+
+                <i class="fa-solid fa-plus"></i>
+
+                Add Faculty
+
+            </button>
+
+        </div>
+
+        <table class="faculty-table">
+
+            <thead>
+
+                <tr>
+
+                    <th>ID</th>
+                    <th>Faculty ID</th>
+                    <th>Name</th>
+                    <th>Department</th>
+                    <th>Designation</th>
+                    <th>Email</th>
+                    <th>Actions</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody>
+
+                <tr>
+
+                    <td>1</td>
+                    <td>FAC001</td>
+                    <td>Dr. Rajesh Kumar</td>
+                    <td>AI & DS</td>
+                    <td>Assistant Professor</td>
+                    <td>rajesh@college.edu</td>
+
+                    <td>
+
+                        <button class="edit-btn"
+                                onclick="editFaculty()">
+
+                            Edit
+
+                        </button>
+
+                        <button class="delete-btn"
+                                onclick="deleteFaculty()">
+
+                            Delete
+
+                        </button>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>2</td>
+                    <td>FAC002</td>
+                    <td>Dr. Priya Sharma</td>
+                    <td>CSE</td>
+                    <td>Associate Professor</td>
+                    <td>priya@college.edu</td>
+
+                    <td>
+
+                        <button class="edit-btn"
+                                onclick="editFaculty()">
+
+                            Edit
+
+                        </button>
+
+                        <button class="delete-btn"
+                                onclick="deleteFaculty()">
+
+                            Delete
+
+                        </button>
+
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>

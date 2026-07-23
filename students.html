@@ -1,0 +1,107 @@
+<div class="students-container">
+
+    <div class="students-card">
+
+        <h2>Student Management</h2>
+
+        <p>Manage all registered students.</p>
+
+        <div class="toolbar">
+
+            <input
+                type="text"
+                id="searchStudent"
+                placeholder="Search by Name or Register Number">
+
+            <button class="add-btn" onclick="addStudent()">
+                <i class="fa-solid fa-plus"></i>
+                Add Student
+            </button>
+
+        </div>
+
+        <table class="student-table">
+
+            <thead>
+
+                <tr>
+
+                    <th>ID</th>
+                    <th>Register No</th>
+                    <th>Name</th>
+                    <th>Department</th>
+                    <th>Year</th>
+                    <th>Email</th>
+                    <th>Actions</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody>
+
+                <tr>
+
+                    <td>1</td>
+                    <td>23AIDS001</td>
+                    <td>Pratheksha</td>
+                    <td>AI & DS</td>
+                    <td>II Year</td>
+                    <td>student@gmail.com</td>
+
+                    <td>
+
+                        <button class="edit-btn"
+                                onclick="editStudent()">
+
+                            Edit
+
+                        </button>
+
+                        <button class="delete-btn"
+                                onclick="deleteStudent()">
+
+                            Delete
+
+                        </button>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>2</td>
+                    <td>23CSE012</td>
+                    <td>Rahul</td>
+                    <td>CSE</td>
+                    <td>III Year</td>
+                    <td>rahul@gmail.com</td>
+
+                    <td>
+
+                        <button class="edit-btn"
+                                onclick="editStudent()">
+
+                            Edit
+
+                        </button>
+
+                        <button class="delete-btn"
+                                onclick="deleteStudent()">
+
+                            Delete
+
+                        </button>
+
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
